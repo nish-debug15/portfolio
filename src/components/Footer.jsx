@@ -81,7 +81,7 @@ const Footer = () => {
       >
         <div className="max-w-6xl mx-auto">
           <p className="font-black font-heading text-sm md:text-base tracking-wide uppercase">
-            &copy; 2026 Nishit Patel &middot; Building things that matter.
+            &copy; 2026 Nishit Patel &middot; Building Systems That Ship
           </p>
         </div>
       </div>
