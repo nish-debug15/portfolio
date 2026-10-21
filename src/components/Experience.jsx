@@ -2,11 +2,12 @@ import React from 'react';
 
 const experiences = [
   {
-    role: 'Machine Learning Intern @ Flyrank AI',
-    date: 'July 2026 - Present',
+    role: 'Machine Learning Engineering Intern @ FlyRank AI',
+    date: 'July 2026 – September 2026',
     description: [
-      'Working on cutting-edge AI solutions and scalable infrastructure.',
-      'Details coming soon. Currently building.',
+      'Completed 17 practical ML assignments covering data wrangling, embeddings, clustering, and intent modeling.',
+      'Built an end to end Search Health Scoring System with feature engineering, leakage analysis, classification, and model explainability.',
+      'Completed the Google Search Ranking & Discoverability Capstone, reviewed and accepted by the lead track mentor.',
     ],
     dotColor: '#0055ff',
   },

@@ -27,7 +27,7 @@ const About = () => {
             pipelines that solve complex, data-heavy problems.
           </p>
           <p>
-            Currently working as a Machine Learning Intern at Flyrank AI, I am passionate about
+            Having recently completed a Machine Learning Internship at FlyRank AI, I am passionate about
             engineering real-world solutions that handle scale and complexity. My trajectory is
             geared toward solving hard, ambiguous problems at the intersection of infrastructure
             and intelligence, the kind that demand both deep technical craft and systems thinking.
