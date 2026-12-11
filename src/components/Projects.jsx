@@ -2,6 +2,27 @@ import React from 'react';
 
 const projects = [
   {
+    title: 'TraceMind',
+    tech: ['FastAPI', 'HDBSCAN', 'ChromaDB', 'Next.js'],
+    desc: 'RAG and HDBSCAN root cause analysis engine for SRE logs matching incoming anomalies against 828 incident postmortems with 2 pass ChromaDB retrieval.',
+    githubUrl: 'https://github.com/nish-debug15/TraceMind',
+    liveUrl: 'https://trace-mind-seven.vercel.app/',
+  },
+  {
+    title: 'UrbanOps',
+    tech: ['Next.js', 'Express.js', 'Socket.io', 'MongoDB'],
+    desc: 'Real time city infrastructure command center featuring 100m geospatial deduplication, severity decay scoring, geohash live rooms, and 4 tier RBAC.',
+    githubUrl: 'https://github.com/nish-debug15/UrbanOps',
+    liveUrl: 'https://urbanops.amplify.app/',
+  },
+  {
+    title: 'IceShadowNet',
+    tech: ['PyTorch', 'Computer Vision', 'Next.js'],
+    desc: 'Leak free lunar polar radar benchmark evaluating CustomCNN, ResNet, and IceUNet across 13,886 Chandrayaan 2 DFSAR patches with an interactive dashboard.',
+    githubUrl: 'https://github.com/nish-debug15/IceShadowNet',
+    liveUrl: 'https://nish-debug15.github.io/IceShadowNet/dashboard/',
+  },
+  {
     title: 'DevPulse',
     tech: ['Python', 'FastAPI', 'PostgreSQL'],
     desc: 'AI-powered engineering standup & bottleneck tracker with automated GitHub syncing.',
@@ -86,30 +107,32 @@ const Projects = () => {
                 {project.desc}
               </p>
             </div>
-            <div className="p-4 border-t-2 border-black bg-gray-50 flex items-center gap-4">
-              {project.liveUrl && (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 brutal-border bg-black text-white px-4 py-2 font-bold text-sm transition-all hover:bg-gray-900"
-                >
-                  Live Demo &rarr;
-                </a>
-              )}
+            <div className="p-4 border-t-2 border-black bg-gray-50 flex flex-wrap items-center gap-3">
               <a
                 href={project.githubUrl}
                 target="_blank"
                 rel="noreferrer"
                 className={`inline-flex items-center gap-2 font-bold text-sm transition-all ${
                   project.liveUrl
-                    ? 'brutal-border bg-white px-4 py-2 hover:bg-gray-100'
+                    ? 'brutal-border brutal-shadow-hover bg-white px-4 py-2'
                     : 'hover:text-[#e53e3e] transition-colors'
                 }`}
               >
                 <GitHubIcon />
                 <span>GitHub</span>
               </a>
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 brutal-border brutal-shadow-hover bg-black text-white px-4 py-2 font-bold text-sm transition-all"
+                >
+                  <span className="w-2 h-2 rounded-full bg-emerald-400" aria-hidden="true" />
+                  <span>Live Demo</span>
+                  <span aria-hidden="true">&#8599;</span>
+                </a>
+              )}
             </div>
           </div>
         ))}
