@@ -2,6 +2,19 @@ import React from 'react';
 
 const publications = [
   {
+    title: 'IceShadowNet: Detection, Localization, and Statistical Evaluation of Lunar South Polar Radar Anomalies in Chandrayaan-2 DFSAR Data',
+    organization: 'School of Computer Science and Engineering, RV University',
+    date: 'November 2026',
+    description: [
+      'Published a leak free empirical benchmark and technical research report evaluating deep learning against classical linear and context matched baselines on 13,886 Chandrayaan-2 DFSAR L-band quad-pol patches across 20 orbital strips.',
+      'Benchmarked CustomCNN (0.8124 ROC-AUC), ResNet, SimCLR, and a 3 seed IceUNet ensemble (0.0117 de-duplicated PR-AUC) with 256 row azimuth guard buffers and paired sub-block bootstrap validation.',
+      'Documented selective prediction limits, structured pruning latency trade-offs, and South Polar Stereographic georeferencing offsets against ISRO SRI imagery in an interactive report and dashboard.',
+    ],
+    link: 'https://nish-debug15.github.io/IceShadowNet/',
+    buttonLabel: 'Read Report',
+    dotColor: '#0055ff',
+  },
+  {
     title: 'Predictive Modeling of Search Engine Visibility Decay: A Machine Learning Approach for Proactive SEO',
     organization: 'FlyRank ML Internship',
     date: 'August 2026',
@@ -12,7 +25,7 @@ const publications = [
     ],
     link: 'https://nish-debug15.github.io/search-health-prediction/',
     buttonLabel: 'Read Report',
-    dotColor: '#0055ff',
+    dotColor: '#e53e3e',
   },
   {
     title: 'Why Your JWT Cookie Dies Between Vercel and EC2 (And How I Fixed It)',
