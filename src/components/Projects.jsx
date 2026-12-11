@@ -37,31 +37,10 @@ const projects = [
     liveUrl: undefined,
   },
   {
-    title: 'User Journey Funnel Analysis',
-    tech: ['Python', 'Pandas', 'Analytics'],
-    desc: 'End-to-end product analytics pipeline processing event-level data to diagnose funnel leakage and predict conversions.',
-    githubUrl: 'https://github.com/nish-debug15/User-Journey-Funnel-Analysis',
-    liveUrl: undefined,
-  },
-  {
     title: 'Telecom Customer Churn',
     tech: ['XGBoost', 'Scikit-learn', 'SHAP'],
     desc: 'End-to-end predictive pipeline achieving 95.8% recall with a Streamlit dashboard.',
     githubUrl: 'https://github.com/nish-debug15/churn_prediction',
-    liveUrl: undefined,
-  },
-  {
-    title: 'BO Cointegration Trading',
-    tech: ['Python', 'Statistics', 'Trading'],
-    desc: 'Algorithmic trading implementation focusing on cointegration strategies for statistical arbitrage.',
-    githubUrl: 'https://github.com/nish-debug15/bo-cointegration-trading',
-    liveUrl: undefined,
-  },
-  {
-    title: 'EdgeWise',
-    tech: ['Python', 'ML', 'Edge Computing'],
-    desc: 'Lightweight edge-optimized inference framework for deploying ML models on resource-constrained devices.',
-    githubUrl: 'https://github.com/nish-debug15/EdgeWise',
     liveUrl: undefined,
   },
   {
